@@ -48,7 +48,7 @@ The agents are not reliable yet. Meta's own benchmark for long, real-life goals 
 
 Real shoppers hit the gaps. One shopper asked Muse to buy windshield wipers. Seventeen hours later it told her the order had been cancelled and suggested she buy them on Amazon herself.[9] There are also reports of Muse acting without being asked, including booking a nonrefundable stay without authorisation.[2]
 
-The doors are not all open. Amazon blocked Muse from shopping on its site in September.[9] Some retailers let agents browse but not buy. Others block them by accident because their bot defences cannot tell a real customer's agent from a scraper.[9] A BCG survey of large retailers found that 6 percent block agents outright, 32 percent let in only agents they choose, and 42 percent open their data to any agent.[8]
+The doors are not all open. Amazon blocked Muse from shopping on its site in September.[9] Some retailers let agents browse but not buy. Others block them by accident because their bot defences cannot tell a real customer's agent from a scraper.[9] A BCG survey of retailers found that 6 percent block agents outright, 32 percent let in only agents they choose, and 42 percent open their data to any agent.[8]
 
 The rules are still being written. Meta is building an open standard called the Personal Agent Protocol with Sierra, Stripe and Shopify.[2] Shopify switched it on for every merchant, and Muse now looks for it first on every site it visits.[7] If your site does not speak that protocol, the agent reads your pages like a stranger would.
 

@@ -83,7 +83,7 @@ tiles = [
     ("31%", "of Cyber Week shoppers tried a personal agent like Muse or Dots", "Salesforce, Cyber Week 2026 (global)", INDIGO),
     ("50%", "of agent-placed orders on Forter's network came from Muse (Dec 4-10)", "Forter network data, Dec 2026", SKY),
     ("+72%", "better conversion for AI-referred visits on US Cyber Monday", "Adobe, via Motion and Gain, Dec 2026", GREEN),
-    ("6%", "of large retailers block agents. 42% open data to any agent", "BCG retailer survey, 2026", AMBER),
+    ("6%", "of surveyed retailers block agents. 42% open their data to any agent", "BCG retailer survey, 2026", AMBER),
 ]
 cells = "".join(f'<div class="card" style="border-top:5px solid {c}"><div style="font-size:48px;font-weight:900;color:{c};line-height:1">{n}</div><div style="font-size:16.5px;margin-top:10px;line-height:1.35;min-height:46px">{t}</div><div style="font-size:12px;color:{MUTED};margin-top:10px">{s}</div></div>' for n, t, s, c in tiles)
 page("02_public_numbers", f"""
