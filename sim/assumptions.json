@@ -1,0 +1,128 @@
+{
+  "_readme": "ALL VALUES ARE ASSUMPTIONS FOR A FICTIONAL RETAILER. [lo, mode, hi] = triangular distribution. Currency AED. Horizon 24 months.",
+  "runs": 2000,
+  "seed": 2027,
+  "baseline": {
+    "active_digital_customers": 400000,
+    "aov_aed": [
+      180,
+      240,
+      320
+    ],
+    "orders_per_customer_month": [
+      0.35,
+      0.5,
+      0.65
+    ],
+    "gross_margin": 0.52,
+    "agent_adoption_month1": 0.01,
+    "agent_adoption_month12": [
+      0.05,
+      0.12,
+      0.22
+    ],
+    "attach_rate_direct": 0.18,
+    "attach_value_ratio": 0.35,
+    "visits_per_order": 4,
+    "retail_media_aed_per_visit": 0.6,
+    "fraud_rate_direct": 0.002,
+    "repeat_loss_without_identity": [
+      0.05,
+      0.1,
+      0.18
+    ],
+    "year2_adoption_growth": 0.6
+  },
+  "scenarios": {
+    "block": {
+      "label": "A. Block agents",
+      "volume_retained": 0.45,
+      "convenience_uplift": 0.0,
+      "attach_rate_agent": 0.18,
+      "extra_discount_agent": 0.0,
+      "media_retained": 1.0,
+      "identity_capture": 1.0,
+      "fraud_rate_agent": 0.002,
+      "setup_cost_aed": 150000,
+      "run_cost_aed_month": 20000
+    },
+    "open_web": {
+      "label": "B. Let agents in, do nothing else",
+      "volume_retained": 1.0,
+      "convenience_uplift": 0.1,
+      "attach_rate_agent": 0.05,
+      "extra_discount_agent": [
+        0.02,
+        0.04,
+        0.07
+      ],
+      "media_retained": 0.0,
+      "identity_capture": 0.3,
+      "fraud_rate_agent": 0.007,
+      "setup_cost_aed": 0,
+      "run_cost_aed_month": 0
+    },
+    "own_the_door": {
+      "label": "C. Own the door (connector + loyalty ID)",
+      "volume_retained": 1.0,
+      "convenience_uplift": 0.12,
+      "attach_rate_agent": 0.12,
+      "extra_discount_agent": [
+        0.01,
+        0.025,
+        0.04
+      ],
+      "media_retained": 0.25,
+      "identity_capture": 0.85,
+      "fraud_rate_agent": 0.0025,
+      "setup_cost_aed": 2500000,
+      "run_cost_aed_month": 150000
+    }
+  },
+  "security": {
+    "block": {
+      "p_major_incident_year": 0.03,
+      "incident_cost_aed": [
+        3000000,
+        6000000,
+        15000000
+      ]
+    },
+    "open_web": {
+      "p_major_incident_year": 0.12,
+      "incident_cost_aed": [
+        3000000,
+        6000000,
+        15000000
+      ]
+    },
+    "own_the_door": {
+      "p_major_incident_year": 0.06,
+      "incident_cost_aed": [
+        3000000,
+        6000000,
+        15000000
+      ]
+    }
+  },
+  "work_agent": {
+    "staff": 40,
+    "hours_saved_week": [
+      2,
+      5,
+      9
+    ],
+    "review_hours_week": [
+      0.5,
+      1,
+      2
+    ],
+    "rework_share": [
+      0.02,
+      0.06,
+      0.15
+    ],
+    "seat_cost_aed_month": 110,
+    "loaded_cost_aed_hour": 120
+  }
+}

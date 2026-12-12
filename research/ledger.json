@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 2,
+      "url": "https://www.arabnews.com/media/exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction-3015876",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 3,
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 4,
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 5,
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 6,
+      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 7,
+      "url": "https://sierra.ai/blog/releasing-poppy",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 8,
+      "url": "https://www.bcg.com/publications/2026/retailers-win-ai-shopping-agents",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 9,
+      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 10,
+      "url": "https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 11,
+      "url": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 12,
+      "url": "https://garant.consulting/en/news/adgm-fsra-ai-agents-4-checks-finance-dec-2026",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 13,
+      "url": "https://retailnet.work/teardowns/ai-shopping-agents-muse-dots-uk-launch-2026",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 14,
+      "url": "https://howimuse.com/muse-starbucks-connector",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 15,
+      "url": "https://research.meta.ai/blog/psival",
+      "title": "",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": 16,
+      "url": "https://techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+      "title": "",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

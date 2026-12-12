@@ -1,0 +1,59 @@
+{
+  "commerce": {
+    "block": {
+      "label": "A. Block agents",
+      "delta_y1_p10": 0.0,
+      "delta_y1_p50": 0.0,
+      "delta_y1_p90": 0.0,
+      "delta_y2_p10": 0.0,
+      "delta_y2_p50": 0.0,
+      "delta_y2_p90": 0.0,
+      "fraud_24m_p50": 2333332.8667346947,
+      "incident_rate_y1": 0.031,
+      "expected_incident_cost": 251282.1711880595,
+      "identity_capture": 1.0,
+      "media_lost_24m_p50": 0.0,
+      "agent_orders_24m_p50": 251997.84268636414
+    },
+    "open_web": {
+      "label": "B. Let agents in, do nothing else",
+      "delta_y1_p10": 7172271.393054217,
+      "delta_y1_p50": 11785091.166584551,
+      "delta_y1_p90": 17295912.485797107,
+      "delta_y2_p10": 16047176.225161076,
+      "delta_y2_p50": 25168596.20768559,
+      "delta_y2_p90": 37239092.381907344,
+      "fraud_24m_p50": 3182783.39967161,
+      "incident_rate_y1": 0.118,
+      "expected_incident_cost": 937075.1830553956,
+      "identity_capture": 0.3,
+      "media_lost_24m_p50": 1343988.4943272753,
+      "agent_orders_24m_p50": 581482.2466487099
+    },
+    "own_the_door": {
+      "label": "C. Own the door (connector + loyalty ID)",
+      "delta_y1_p10": 4667205.11847949,
+      "delta_y1_p50": 9460392.106796086,
+      "delta_y1_p90": 15600994.100226343,
+      "delta_y2_p10": 19084455.013817728,
+      "delta_y2_p50": 30692300.904973686,
+      "delta_y2_p90": 45820560.280305505,
+      "fraud_24m_p50": 2589465.3916419093,
+      "incident_rate_y1": 0.062,
+      "expected_incident_cost": 495368.62332010496,
+      "identity_capture": 0.85,
+      "media_lost_24m_p50": 1007991.3707454565,
+      "agent_orders_24m_p50": 619223.517668266
+    }
+  },
+  "work_agent": {
+    "staff": 40,
+    "net_hours_week_p10": 139.48890358547513,
+    "net_hours_week_p50": 150.36318895954486,
+    "net_hours_week_p90": 161.89645114764903,
+    "fte_equivalent_p50": 3.7590797239886213,
+    "seat_cost_aed_month": 4400,
+    "time_value_aed_month_p50": 78128.71298337952
+  },
+  "note": "Synthetic data. Fictional company. Assumptions in sim/assumptions.json."
+}
