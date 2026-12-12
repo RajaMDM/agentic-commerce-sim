@@ -56,7 +56,7 @@ So the excitement is right about direction and early on timing.
 
 ## Who in the region moved first, and how
 
-[INSERT IMAGE 2: 03_mena_first_movers.png]
+[INSERT IMAGE 2: 03_mena_first_movers_v2.png]
 
 Caption: Three different bets by the Gulf's early movers.
 
