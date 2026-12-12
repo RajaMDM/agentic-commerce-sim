@@ -3,7 +3,7 @@
 Order: publish the article on Substack, then this post, then the Substack link in the first comment, pinned. Pick one hook.
 
 ## Hook A (recommended)
-Muse went live in the Gulf this week. Every retail boardroom asked the same thing: how much will it sell for us?
+Meta's Muse went live in the Gulf on 10 December. The first question I heard from retail leaders: how much will it sell for us?
 
 It won't sell anything for you. It buys for your customers. That is a different job.
 
@@ -15,10 +15,10 @@ That is what Muse means for Gulf retail.
 ## Hook C
 Careem launched its own AI agent the same week Meta's Muse arrived. And it joined Muse as a launch partner anyway.
 
-That one move tells you how to play this.
+I think that move is worth studying.
 
 ## Body (use under any hook)
-I looked at the published data (every figure sourced), the region's first movers, and the security bill nobody is budgeting for. I also built an open simulation with clearly synthetic data to test three choices: block agents, let them in, or own the door.
+I looked at the published data (every figure sourced), the region's first movers, and the security risks that get too little airtime. I also built an open simulation with clearly synthetic data to test three choices: block agents, let them in, or own the door.
 
 In my simulation (synthetic numbers, fictional retailer), blocking cost the most, letting agents in paid first, and owning the door paid longer.
 
