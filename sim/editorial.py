@@ -136,7 +136,7 @@ rows = [("open_web", "B. Let agents in, change nothing else", AMBER), ("own_the_
 mx = max(c[k]["delta_y2_p90"] for k, _, _ in rows)
 def bar(k, yk, col):
     v = c[k]; p10, p50, p90 = v[f"delta_{yk}_p10"], v[f"delta_{yk}_p50"], v[f"delta_{yk}_p90"]
-    W = 460
+    W = 410
     return (f'<div style="position:relative;height:34px;margin-top:6px">'
             f'<div style="position:absolute;left:0;top:6px;height:22px;width:{p50/mx*W:.0f}px;background:{col}"></div>'
             f'<div style="position:absolute;left:{p10/mx*W:.0f}px;top:16px;width:{(p90-p10)/mx*W:.0f}px;border-top:2px solid {INK}"></div>'
