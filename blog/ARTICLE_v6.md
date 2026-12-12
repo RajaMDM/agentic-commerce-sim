@@ -1,4 +1,4 @@
-# Your next customer is software
+# Your best customer just hired an agent
 
 Subtitle: Meta's Muse reached the Gulf on 10 December, the same day Claude Duet opened to UAE users. What is real, what is hype, and what retailers should do about it.
 

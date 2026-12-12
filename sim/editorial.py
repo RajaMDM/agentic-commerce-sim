@@ -51,7 +51,7 @@ def page(name, h, kicker, right, headline, dek, body, sources):
 cover_body = f"""
 <div style="display:flex;gap:46px;margin-top:6px">
  <div style="flex:1.2">
-  <div style="font-weight:900;font-size:80px;line-height:.98;margin-top:6px">Your next customer is <span style="color:{TEAL}">software</span>.</div>
+  <div style="font-weight:900;font-size:80px;line-height:.98;margin-top:6px">Your best customer just hired an <span style="color:{TEAL}">agent</span>.</div>
   <div style="font-size:24px;color:{MUTED};margin-top:22px;line-height:1.35;max-width:620px">Muse, Claude Duet and the new wave of AI agents. What is real, what is hype, and what retailers should do next.</div>
   <div style="display:flex;margin-top:30px;border-top:1px solid {RULE}">
    <div style="flex:1;padding:12px 14px 0 0"><div class="num" style="font-size:30px;color:{CORAL}">A</div><div style="font-weight:700;font-size:18px;margin-top:4px">Block it</div></div>
