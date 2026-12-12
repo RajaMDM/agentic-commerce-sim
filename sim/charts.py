@@ -40,7 +40,7 @@ page("cover", f"""
  <div style="flex:0.85;display:flex;justify-content:center">
   <div style="width:330px;height:540px;border-radius:44px;background:{INK};padding:14px;box-shadow:0 20px 50px rgba(15,23,42,.25)">
    <div style="width:100%;height:100%;border-radius:32px;background:#EAF7F1;padding:22px 16px;font-size:15px;line-height:1.35">
-    <div style="text-align:center;color:{MUTED};font-size:12px;margin-bottom:14px">Your agent · today 7:42</div>
+    <div style="text-align:center;color:{MUTED};font-size:12px;margin-bottom:14px">Illustration · not a real conversation</div>
     <div style="background:#D9FDD3;border-radius:14px 14px 4px 14px;padding:11px 13px;margin-left:40px">Reorder my usual groceries. Under Dh200. Ask me before checkout.</div>
     <div style="background:#fff;border-radius:14px 14px 14px 4px;padding:11px 13px;margin:12px 34px 0 0">Basket ready. 23 items from your usual store. <b>Dh184</b>. Two swaps because of stock. Approve?</div>
     <div style="display:flex;gap:8px;margin:12px 34px 0 0"><div style="flex:1;text-align:center;background:{TEAL};color:#fff;border-radius:10px;padding:9px;font-weight:700">Approve</div><div style="flex:1;text-align:center;background:#fff;border-radius:10px;padding:9px;font-weight:700;color:{MUTED}">Show swaps</div></div>
@@ -174,11 +174,11 @@ page("05_keep_vs_lose", f"""
 <div style="display:flex;gap:20px;margin-top:24px">{cards}</div>""", 620, foot=SYN, badge="SYNTHETIC DATA")
 
 # ---------- 06 Landscape ----------
-ag = [("Meta Muse", "Shoppers", "WhatsApp, iOS, Android, web", "Free, paid tiers for heavy use", "Approval per purchase. Credentials kept away from the agent", "Live in the GCC with 11 local partners", SKY),
-      ("OpenAI Dots", "Shoppers", "Inside ChatGPT", "Paid ChatGPT plans", "Wallet pays with tokens, biometric check each time", "Retail partners in US, UK, Korea", GREEN),
-      ("Google Tasks", "Shoppers", "Inside Gemini", "Free in six launch countries", "Approval for high-stakes actions", "Calls stores to check price and stock (US)", AMBER),
-      ("Claude Duet", "Professionals and small business", "Own app, iOS, Android, Mac, web", "Included in paid Claude plans", "Never sees credentials. Approval for payments and deletes", "Live in the UAE. Runs the head office, not the shelf", INDIGO)]
-hdr = ["Built for", "Lives in", "Price", "Safety", "Gulf retail angle"]
+ag = [("Meta Muse", "Shoppers", "WhatsApp, iOS, Android, web", "Free for most use, paid plans for heavier use", "Approval for every purchase. Never sees passwords or card details", "Live in six Gulf states with 11 local partners", SKY),
+      ("OpenAI Dots", "Shoppers", "Inside ChatGPT", "ChatGPT Wallet pays with a token, not your card number", "Face ID or fingerprint before each purchase", "Not confirmed in the Gulf at time of writing", GREEN),
+      ("Google Tasks", "Shoppers", "Inside Gemini", "Free in the US, Canada, Japan, Korea, Australia and India", "Pays with Google Pay. Can call businesses for you", "Gulf not in the free launch list", AMBER),
+      ("Claude Duet", "Professionals and small business", "Own app on iOS, Android, Mac and web", "Pro, Max, Ultra and Team plans", "Checks before sending or buying. Never directly sees passwords", "Live in the UAE. Runs the head office, not the shelf", INDIGO)]
+hdr = ["Built for", "Lives in", "Access", "Payments and safety", "Gulf status"]
 cards = ""
 for name, *vals, col in ag:
     lines = "".join(f'<div style="padding:7px 0;border-bottom:1px solid {LINE}"><div style="color:{MUTED};font-size:11.5px;text-transform:uppercase;letter-spacing:1px;font-weight:700">{h}</div><div style="font-size:15px;margin-top:2px">{v}</div></div>' for h, v in zip(hdr, vals))

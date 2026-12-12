@@ -37,14 +37,14 @@ body{{width:1200px;height:690px;background:{PAPER};color:{INK};padding:38px 54px
 </style></head><body>
 <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid {INK};padding-bottom:10px">
   <div class="lab" style="color:{INK}">The week the Gulf got agents</div>
-  <div class="lab" style="color:{MUTED}">9 to 11 December 2026</div>
+  <div class="lab" style="color:{MUTED}">10 and 11 December 2026</div>
 </div>
 <div style="font:700 40px/1.1 Georgia;margin-top:16px;max-width:1000px">Three ways the region's first movers plugged in</div>
 
 <div style="display:flex;gap:28px;margin-top:26px;border-top:2px solid {RULE}">
-  {day("WED", "9 DEC", ["careem.png"], "Careem launches <b>AskCareem</b>, its own agent, in Dubai and Amman.", CAREEM)}
+  {day("THU", "10 DEC", ["careem.png"], "Careem launches <b>AskCareem</b> in beta for Careem Plus members in Dubai and Amman.", CAREEM)}
   {day("THU", "10 DEC", ["meta.png", "claude.png"], "<b>Muse</b> goes live in six Gulf states with 11 local partners. <b>Claude Duet</b> opens in 150+ countries, UAE included.", META)}
-  {day("FRI", "11 DEC", ["emiratesnbd.png", "anthropic.png"], "<b>Emirates NBD</b> teams up with Anthropic to put Claude across its engineering.", CLAUDE)}
+  {day("FRI", "11 DEC", ["emiratesnbd.png", "anthropic.png"], "<b>Emirates NBD</b> teams up with Anthropic to put Claude and Claude Code into its software engineering.", CLAUDE)}
 </div>
 
 <div style="display:flex;margin-top:30px;border-top:1px solid {RULE};padding-top:22px">
@@ -60,14 +60,14 @@ body{{width:1200px;height:690px;background:{PAPER};color:{INK};padding:38px 54px
   </div>
   <div style="flex:1;padding-left:26px">
     <div style="display:flex;gap:14px;align-items:flex-end"><div class="num" style="color:{CLAUDE}">03</div><div><div class="lab" style="color:{CLAUDE}">Work agents inside</div><div style="font:15px Georgia;color:{MUTED};margin-top:3px">Faster teams, not shoppers</div></div></div>
-    <div style="display:flex;align-items:center;gap:12px;margin-top:18px"><img src="logos/emiratesnbd.png" style="width:44px;height:44px;object-fit:contain"><div style="font:16px/1.3 Georgia"><b>Emirates NBD</b><br>Claude and Claude Code in engineering</div></div>
-    <div style="display:flex;align-items:center;gap:12px;margin-top:14px"><img src="logos/salesforce.svg" style="width:44px;height:44px;object-fit:contain"><div style="font:16px/1.3 Georgia"><b>Salesforce, Saudi</b><br>Claude inside CRM via Claudeforce</div></div>
-    <div style="font:13px/1.4 -apple-system,Arial;color:{MUTED};margin-top:14px">No MENA firm has announced a Duet rollout yet.</div>
+    <div style="display:flex;align-items:center;gap:12px;margin-top:18px"><img src="logos/emiratesnbd.png" style="width:44px;height:44px;object-fit:contain"><div style="font:16px/1.3 Georgia"><b>Emirates NBD</b><br>Claude and Claude Code in software engineering</div></div>
+    <div style="display:flex;align-items:center;gap:12px;margin-top:14px"><img src="logos/salesforce.svg" style="width:44px;height:44px;object-fit:contain"><div style="font:16px/1.3 Georgia"><b>Salesforce, Saudi</b><br>Claudeforce brings Claude into Salesforce data</div></div>
+    <div style="font:13px/1.4 -apple-system,Arial;color:{MUTED};margin-top:14px">No public MENA Duet rollout found yet.</div>
   </div>
 </div>
 
 <div style="position:absolute;bottom:16px;left:54px;right:54px;border-top:1px solid {RULE};padding-top:8px;font:11.5px -apple-system,Arial;color:{MUTED};display:flex;justify-content:space-between">
-  <span>Sources: Arab News, Gulf Business, The National, Careem, WAM, Arabian Business. Logos are trademarks of their owners, shown for identification only.</span>
+  <span>Sources: Arab News, The National, Careem, Anthropic, WAM, Arabian Business. Logos are trademarks of their owners, shown for identification only.</span>
   <span>© 2026 trykarkedekho.com. All rights reserved.</span>
 </div>
 </body></html>"""
