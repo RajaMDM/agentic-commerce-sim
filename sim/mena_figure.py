@@ -8,10 +8,13 @@ META, CAREEM, CLAUDE = "#0866FF", "#00A651", "#D97757"
 
 partners = [("carrefouruae.png", "Carrefour"), ("noon.png", "noon"), ("careem.png", "Careem"), ("bayut.png", "Bayut"),
             ("dubizzle.png", "dubizzle"), ("landmarkgroup.png", "Landmark"), ("faces.png", "FACES"), ("myaster.png", "myAster"),
-            ("ananinja.png", "Ninja"), ("salla.png", "Salla"), (None, "LuLu")]
+            ("ananinja.png", "Ninja"), ("salla.png", "Salla"), ("lulu.jpg", "LuLu")]
 
 
 def tile(src, name):
+    if src == "lulu.jpg":  # wide wordmark with whitespace: zoom into the centre
+        img = '<div style="width:52px;height:52px;border-radius:10px;background:#fff url(logos/lulu.jpg) center/115% no-repeat;border:1px solid #EEE;box-sizing:border-box;margin:0 auto"></div>'
+        return f'<div style="text-align:center;width:62px">{img}<div style="font:600 11.5px -apple-system,Arial;color:{INK};margin-top:5px">{name}</div></div>'
     img = (f'<img src="logos/{src}" style="width:52px;height:52px;object-fit:contain;border-radius:10px">' if src else
            f'<div style="width:52px;height:52px;border-radius:10px;background:#E8F5E9;color:#1B5E20;font:800 15px Georgia;display:flex;align-items:center;justify-content:center">LuLu</div>')
     return f'<div style="text-align:center;width:62px">{img}<div style="font:600 11.5px -apple-system,Arial;color:{INK};margin-top:5px">{name}</div></div>'
