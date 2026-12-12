@@ -17,8 +17,9 @@ SYN = f"SYNTHETIC DATA · fictional retailer · illustrative only · github.com/
 def page(name, body, h=675, foot=COPY, badge=None):
     b = f'<div style="position:absolute;top:30px;right:44px;background:{AMBER};color:#fff;font-weight:800;font-size:14px;letter-spacing:1.5px;padding:8px 14px;border-radius:8px">{badge}</div>' if badge else ""
     (OUT / f"{name}.html").write_text(f"""<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{{font-family:Calibri;src:url(fonts/Calibri.ttf)}}@font-face{{font-family:Calibri;font-weight:700 900;src:url(fonts/Calibrib.ttf)}}@font-face{{font-family:Calibri;font-style:italic;src:url(fonts/Calibrii.ttf)}}@font-face{{font-family:Calibri;font-weight:700 900;font-style:italic;src:url(fonts/Calibriz.ttf)}}
 *{{box-sizing:border-box;margin:0;padding:0}}
-body{{width:1200px;height:{h}px;background:{BG};color:{INK};font-family:-apple-system,'Segoe UI',Calibri,Arial,sans-serif;padding:40px 52px;position:relative;overflow:hidden}}
+body{{width:1200px;height:{h}px;background:{BG};color:{INK};font-family:Calibri,sans-serif;padding:40px 52px;position:relative;overflow:hidden}}
 .k{{color:{TEAL};font-size:14px;letter-spacing:2px;text-transform:uppercase;font-weight:800}}
 h1{{font-size:36px;line-height:1.15;margin:8px 0 6px;font-weight:800;max-width:1000px}}
 .sub{{color:{MUTED};font-size:17px}}
@@ -34,7 +35,7 @@ page("cover", f"""
  <div style="flex:1.15">
   <div class="k">Agentic commerce · Gulf retail · December 2026</div>
   <div style="font-size:66px;font-weight:900;line-height:1.02;margin-top:16px">Your next customer is <span style="color:{TEAL}">software</span>.</div>
-  <div style="font-size:22px;color:{MUTED};margin-top:22px;line-height:1.4">Muse, Claude Duet and the agents that arrived at once. What is real, what is hype, and what retailers do next.</div>
+  <div style="font-size:22px;color:{MUTED};margin-top:22px;line-height:1.4">Muse, Claude Duet and the new wave of AI agents. What is real, what is hype, and what retailers should do next.</div>
   <div style="margin-top:26px"><span class="pill" style="background:#FEE2E2;color:{CORAL}">Block it</span><span class="pill" style="background:#FEF3C7;color:#B45309">Let it in</span><span class="pill" style="background:#CCFBF1;color:#0F766E">Own the door</span></div>
  </div>
  <div style="flex:0.85;display:flex;justify-content:center">
@@ -130,7 +131,7 @@ items = [("open_web", "B. Let agents in, do nothing else", AMBER), ("own_the_doo
 maxv = max(c[k]["delta_y2_p90"] for k, _, _ in items) * 1.12
 W, H, x0, y0 = 1090, 360, 70, 320
 scale = (H - 60) / maxv
-svg = [f'<svg width="{W}" height="{H+30}" font-family="Arial">']
+svg = [f'<svg width="{W}" height="{H+30}" font-family="Calibri">']
 for gv in range(0, int(maxv / 1e6) + 1, 10):
     y = y0 - gv * 1e6 * scale
     svg.append(f'<line x1="{x0}" x2="{W}" y1="{y}" y2="{y}" stroke="{LINE}"/><text x="{x0-10}" y="{y+5}" fill="{MUTED}" font-size="13" text-anchor="end">+{gv}M</text>')

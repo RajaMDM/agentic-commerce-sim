@@ -1,3 +1,4 @@
 research/*.txt
 __pycache__/
 .DS_Store
+charts/fonts/
