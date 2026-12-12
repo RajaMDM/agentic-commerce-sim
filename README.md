@@ -4,7 +4,9 @@ A small, open simulation of what happens to a retailer when customers start shop
 
 All data is synthetic. "Oasis Retail Group" is fictional. Every number is an assumption in one file, `sim/assumptions.json`. Change it and re-run. The point is the shape of the trade-offs, not the exact figures.
 
-![Scenarios](https://github.com/RajaMDM/agentic-commerce-sim/blob/main/charts/01_scenarios.png?raw=true)
+Every simulation chart carries a SYNTHETIC DATA badge. Published market data used in the article (Checkout.com, Salesforce, Forter, Adobe, BCG) is shown separately and cited in `blog/`.
+
+![Scenarios](https://github.com/RajaMDM/agentic-commerce-sim/blob/main/charts/04_scenarios.png?raw=true)
 
 ## The three choices
 
@@ -16,7 +18,7 @@ C. Own the door. A proper connector (for example on the Personal Agent Protocol)
 
 Each choice carries a fraud rate and a yearly chance of a major security incident. Agent shoppers you cannot identify repeat less in year two because they get no points or personalisation.
 
-![What each choice keeps](https://github.com/RajaMDM/agentic-commerce-sim/blob/main/charts/02_keep_vs_lose.png?raw=true)
+![What each choice keeps](https://github.com/RajaMDM/agentic-commerce-sim/blob/main/charts/05_keep_vs_lose.png?raw=true)
 
 ## What the default assumptions show
 
@@ -34,7 +36,7 @@ Standard library only for the model. `shot-scraper` only if you want PNG charts.
 ```bash
 python3 sim/simulate.py          # prints results, writes output/results.json
 python3 sim/charts.py            # writes charts/*.html
-shot-scraper "$PWD/charts/01_scenarios.html" -o "$PWD/charts/01_scenarios.png" --width 1200 --height 680
+shot-scraper "$PWD/charts/01_scenarios.html" -o "$PWD/charts/04_scenarios.png" --width 1200 --height 680
 ```
 
 The model compares scenarios on paired runs: each of the 2,000 runs draws one market (order value, frequency, agent adoption, identity effect) and plays all three choices against it.
